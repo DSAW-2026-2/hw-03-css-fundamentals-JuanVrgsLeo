@@ -2,6 +2,8 @@
     box-sizing: border-box; 
 }
 body {
+    background-color: #0000;
+    color: white;
     margin: 0;
     font-family: Arial, sans-serif;
 }
@@ -11,4 +13,5 @@ main {
 header {
     padding: 20px;
     margin-bottom: 20px;
+    text-align: center;
 }
