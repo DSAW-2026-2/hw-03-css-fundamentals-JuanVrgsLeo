@@ -8,3 +8,7 @@ body {
 main {
     padding: 40px;
 }
+header {
+    padding: 20px;
+    margin-bottom: 20px;
+}
